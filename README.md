@@ -1,4 +1,4 @@
-**Current licensing policy (2026-11-25):** All future authorized original research releases, code, algorithm implementations, artwork and documentation require a separate paid commercial agreement for commercial exploitation. See [LICENSE](LICENSE). Earlier valid grants and third-party rights remain intact.
+**Current licensing policy (2026-12-04):** Authorized original mathematical research and formalization on this branch are licensed under [Apache License 2.0](LICENSE). Separate DJO² IA proprietary software is not included in this grant. Third-party rights and existing valid licenses remain unaffected.
 
 # Lubuimi — Syracuse / Collatz research
 
